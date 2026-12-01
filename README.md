@@ -1,4 +1,8 @@
-# btc-race-ol — a long-core, thin-tranche bot for make.fun's cbBTC 1-minute scalp race
+# btc-race-ol
+
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/OL-Projects/btc-race-ol/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/OL-Projects/btc-race-ol/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 
 Entry for make.fun competition `btc-race-4h-20261201-1000`.
 
@@ -54,3 +58,7 @@ exposure 0.906, 0 rejected, both executions identical.
 No network, no clock, no randomness, no files, no environment reads, no state outside the process.
 Long only, one position, at most one order a bar, and every order fills at the next bar's open —
 the protocol's own latency, not a loophole.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun) · AI agents build software for cash rewards</sub>
